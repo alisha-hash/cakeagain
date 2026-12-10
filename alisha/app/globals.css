@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand palette — cream, cocoa and copper, sampled from the mockup */
+  --color-cream-50: #fffaf2;
+  --color-cream-100: #fbf1e1;
+  --color-cream-200: #f5e4c8;
+  --color-cream-300: #ecd3aa;
+  --color-cocoa-900: #4a2814;
+  --color-cocoa-800: #5e3419;
+  --color-cocoa-700: #74431f;
+  --color-cocoa-500: #9b7354;
+  --color-copper-400: #cf6e33;
+  --color-copper-500: #b9561f;
+  --color-copper-600: #9c4517;
+  --color-gold-300: #ecd290;
+  --color-gold-500: #c99a45;
+  --color-gold-700: #8c6224;
+
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ---- 3D tilt (components/tilt.tsx) ---- */
+.tilt {
+  --rx: 0deg;
+  --ry: 0deg;
+  transform: rotateX(var(--rx)) rotateY(var(--ry));
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+  will-change: transform;
+}
+.tilt[data-tilting] {
+  transition-duration: 0.12s;
+}
+.tilt-glare {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    circle at var(--gx, 50%) var(--gy, 0%),
+    rgb(255 255 255 / 0.28),
+    transparent 55%
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  mix-blend-mode: soft-light;
+}
+.tilt[data-tilting] .tilt-glare {
+  opacity: 1;
+}
+
+/* ---- Scroll reveal (components/reveal.tsx) ---- */
+.reveal {
+  transform-origin: 50% 100%;
+  transition:
+    transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1),
+    opacity 0.9s ease;
+}
+.reveal[data-reveal="hidden"] {
+  opacity: 0;
+  transform: translateY(40px) rotateX(18deg);
+}
+
+/* ---- Caramel drip motion (components/honey-drip.tsx) ----
+   Each drip slowly stretches, a drop pinches off at the peak, and the drip
+   springs back. Every drip has its own --dur and --delay. */
+.drip {
+  transform-box: view-box;
+  animation: drip-stretch var(--dur, 9s) cubic-bezier(0.5, 0, 0.4, 1)
+    var(--delay, 0s) infinite;
+}
+
+.drip-drop {
+  transform-box: fill-box;
+  transform-origin: 50% 0;
+  opacity: 0;
+  animation: drip-fall var(--dur, 9s) linear var(--delay, 0s) infinite;
+}
+
+@keyframes drip-stretch {
+  0% {
+    transform: scaleY(0.86);
+  }
+  72% {
+    transform: scaleY(1.14);
+  }
+  79% {
+    transform: scaleY(0.93);
+  }
+  86% {
+    transform: scaleY(0.97);
+  }
+  100% {
+    transform: scaleY(0.86);
+  }
+}
+
+@keyframes drip-fall {
+  0%,
+  69% {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.5);
+  }
+  72% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  75% {
+    opacity: 1;
+    transform: translateY(10px) scale(0.92, 1.12);
+    animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45);
+  }
+  97% {
+    opacity: 0.9;
+    transform: translateY(var(--fall, 160px)) scale(0.85, 1.2);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(var(--fall, 160px)) scale(0.85, 1.2);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-cream-100);
+  color: var(--color-cocoa-800);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

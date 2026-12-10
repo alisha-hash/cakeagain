@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 520">
+  <!-- Placeholder illustration: replace with a real product photo (transparent PNG/WebP) -->
+  <defs>
+    <linearGradient id="sponge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9a861"/>
+      <stop offset="0.35" stop-color="#f3d39b"/>
+      <stop offset="0.7" stop-color="#ebc07c"/>
+      <stop offset="1" stop-color="#c58f45"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e7dccb"/>
+    </linearGradient>
+    <radialGradient id="berry" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#f26b7d"/>
+      <stop offset="0.55" stop-color="#d42a46"/>
+      <stop offset="1" stop-color="#8e1027"/>
+    </radialGradient>
+    <radialGradient id="cream" cx="0.45" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f1ebe1"/>
+    </radialGradient>
+
+    <symbol id="rb" viewBox="-26 -26 52 52">
+      <circle r="24" fill="url(#berry)"/>
+      <g fill="#ff9aa8" opacity="0.55">
+        <circle cx="-10" cy="-11" r="5"/><circle cx="2" cy="-14" r="5"/><circle cx="12" cy="-6" r="5"/>
+        <circle cx="-14" cy="1" r="5"/><circle cx="-3" cy="-2" r="5"/><circle cx="9" cy="5" r="5"/>
+        <circle cx="-8" cy="11" r="5"/><circle cx="4" cy="13" r="5"/><circle cx="15" cy="9" r="4"/>
+      </g>
+      <g fill="#7a0d22" opacity="0.35">
+        <circle cx="-10" cy="-11" r="5.5" fill="none" stroke="#7a0d22" stroke-width="1"/>
+        <circle cx="2" cy="-14" r="5.5" fill="none" stroke="#7a0d22" stroke-width="1"/>
+        <circle cx="-3" cy="-2" r="5.5" fill="none" stroke="#7a0d22" stroke-width="1"/>
+        <circle cx="9" cy="5" r="5.5" fill="none" stroke="#7a0d22" stroke-width="1"/>
+        <circle cx="-8" cy="11" r="5.5" fill="none" stroke="#7a0d22" stroke-width="1"/>
+      </g>
+      <circle cx="-9" cy="-12" r="3" fill="#fff" opacity="0.7"/>
+    </symbol>
+
+    <symbol id="leaf" viewBox="-40 -16 80 32">
+      <path d="M-38 0 C-20 -18 20 -18 38 0 C20 18 -20 18 -38 0Z" fill="#4f9a45"/>
+      <path d="M-38 0 C-20 -18 20 -18 38 0" fill="#6cb85c"/>
+      <path d="M-34 0 H34" stroke="#2f6b2a" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-14 0 L-4 -9 M0 0 L10 -9 M14 0 L22 -7 M-14 0 L-4 9 M0 0 L10 9 M14 0 L22 7" stroke="#2f6b2a" stroke-width="1.2" opacity="0.7"/>
+    </symbol>
+  </defs>
+
+  <!-- plate -->
+  <ellipse cx="320" cy="438" rx="300" ry="62" fill="#c9b79d" opacity="0.35"/>
+  <ellipse cx="320" cy="420" rx="300" ry="60" fill="url(#plate)"/>
+  <ellipse cx="320" cy="414" rx="262" ry="46" fill="#fbf7f0"/>
+
+  <!-- sponge -->
+  <path d="M90 250 V380 A230 44 0 0 0 550 380 V250Z" fill="url(#sponge)"/>
+  <g fill="#b98040" opacity="0.35">
+    <circle cx="140" cy="330" r="3"/><circle cx="210" cy="360" r="2.5"/><circle cx="300" cy="340" r="3"/>
+    <circle cx="380" cy="372" r="2.5"/><circle cx="460" cy="335" r="3"/><circle cx="510" cy="362" r="2.5"/>
+    <circle cx="250" cy="310" r="2"/><circle cx="420" cy="306" r="2"/>
+  </g>
+
+  <!-- cream top with soft drips -->
+  <path d="M78 246
+           C78 196 562 196 562 246
+           C562 262 556 270 548 272
+           C544 300 526 304 522 278
+           C500 290 470 292 452 286
+           C448 318 424 322 420 290
+           C380 298 340 300 300 296
+           C294 324 270 326 266 294
+           C220 292 180 288 150 280
+           C146 308 122 310 118 276
+           C96 270 78 262 78 246Z" fill="url(#cream)"/>
+  <ellipse cx="320" cy="226" rx="236" ry="40" fill="#fffdf8"/>
+  <path d="M120 232 C200 210 260 240 320 222 C380 206 450 236 520 218" stroke="#efe6d8" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+  <!-- raspberries piled on top -->
+  <g>
+    <use href="#rb" x="150" y="174" width="56" height="56"/>
+    <use href="#rb" x="200" y="160" width="60" height="60"/>
+    <use href="#rb" x="252" y="150" width="62" height="62"/>
+    <use href="#rb" x="306" y="146" width="62" height="62"/>
+    <use href="#rb" x="360" y="152" width="60" height="60"/>
+    <use href="#rb" x="410" y="164" width="58" height="58"/>
+    <use href="#rb" x="456" y="180" width="52" height="52"/>
+    <use href="#rb" x="226" y="112" width="60" height="60"/>
+    <use href="#rb" x="280" y="104" width="64" height="64"/>
+    <use href="#rb" x="336" y="108" width="62" height="62"/>
+    <use href="#rb" x="388" y="122" width="58" height="58"/>
+    <use href="#rb" x="300" y="64" width="58" height="58"/>
+    <use href="#rb" x="350" y="76" width="54" height="54"/>
+  </g>
+
+  <!-- mint -->
+  <use href="#leaf" x="190" y="74" width="110" height="44" transform="rotate(-28 245 96)"/>
+  <use href="#leaf" x="246" y="52" width="96" height="40" transform="rotate(-62 294 72)"/>
+  <use href="#leaf" x="372" y="56" width="90" height="38" transform="rotate(18 417 75)"/>
+
+  <!-- berries tumbling onto the plate -->
+  <use href="#rb" x="96" y="392" width="54" height="54"/>
+  <use href="#rb" x="140" y="410" width="48" height="48"/>
+  <use href="#rb" x="118" y="436" width="44" height="44"/>
+</svg>
